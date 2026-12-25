@@ -1,3 +1,5 @@
+
+CREATE DATABASE IF NOT EXISTS iot_platform;
 USE iot_platform;
 
 -- create tables
@@ -5,7 +7,7 @@ USE iot_platform;
 CREATE TABLE
     locations (
         id INT PRIMARY KEY AUTO_INCREMENT,
-        name VARCHAR(100) NOT NULL,
+        name  nVARCHAR(100) NOT NULL,
         address VARCHAR(255) NOT NULL,
         description TEXT
     );

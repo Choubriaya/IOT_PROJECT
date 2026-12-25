@@ -5,6 +5,9 @@ require __DIR__."/DAL/devicesDAL.php";
 $search = $_GET["search"] ?? "";
 $status = $_GET["status"] ?? "";
 $devices = getDevices($search);
+// echo "<pre>";
+// var_dump($devices[0][1]);
+// echo "</pre>";
 
 $filteredDevices = [];
 
